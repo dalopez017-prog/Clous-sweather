@@ -1,2 +1,6 @@
-# Clous-sweather
-este desarrollo web, contiene el html, css y js de una tienda online de venta de suéteres navideños
+# Tienda Online Clous-sweather
+## Nombre: Diego López
+
+Este proyecto es una tiendo online de suéteres navideños 
+
+El desarrollo puede ser utilizado siempre y cuando se cite al autor
